@@ -1,0 +1,10 @@
+study-search:
+  version: 1.x
+  css:
+    theme:
+      css/study-search.css: {}
+  js:
+    js/study-search.js: {}
+  dependencies:
+    - core/drupal
+    - core/jquery

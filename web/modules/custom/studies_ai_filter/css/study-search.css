@@ -1,0 +1,112 @@
+/**
+ * @file
+ * Styles for the study search block.
+ */
+
+.study-search-block {
+  background: #f8f9fa;
+  border: 1px solid #dee2e6;
+  border-radius: 8px;
+  padding: 20px;
+  margin: 20px 0;
+}
+
+.study-search-block .form-item-search-query label {
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.study-search-block .form-item-search-query .description {
+  color: #666;
+  font-size: 0.9em;
+  margin-bottom: 10px;
+}
+
+.study-search-block textarea {
+  width: 100%;
+  border: 1px solid #ced4da;
+  border-radius: 4px;
+  padding: 10px;
+  font-size: 14px;
+  resize: vertical;
+  transition: border-color 0.3s ease;
+}
+
+.study-search-block textarea:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+  outline: none;
+}
+
+.study-search-block .form-actions {
+  margin-top: 15px;
+  text-align: right;
+}
+
+.study-search-block .btn {
+  background-color: #007bff;
+  color: white;
+  border: 1px solid #007bff;
+  padding: 10px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.study-search-block .btn:hover {
+  background-color: #0056b3;
+  border-color: #0056b3;
+}
+
+.study-search-block .btn:disabled {
+  background-color: #6c757d;
+  border-color: #6c757d;
+  cursor: not-allowed;
+}
+
+.study-search-results {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid #dee2e6;
+}
+
+.study-search-results .alert {
+  padding: 12px 16px;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  margin-bottom: 16px;
+}
+
+.study-search-results .alert-info {
+  color: #0c5460;
+  background-color: #d1ecf1;
+  border-color: #bee5eb;
+}
+
+.study-search-loading {
+  display: none;
+  text-align: center;
+  padding: 20px;
+  color: #666;
+}
+
+.study-search-loading.active {
+  display: block;
+}
+
+.study-search-spinner {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  border: 3px solid rgba(0, 123, 255, 0.3);
+  border-radius: 50%;
+  border-top-color: #007bff;
+  animation: spin 1s ease-in-out infinite;
+  margin-right: 10px;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}

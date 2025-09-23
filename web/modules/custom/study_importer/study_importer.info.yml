@@ -1,0 +1,7 @@
+name: Study Importer
+description: 'Provides Drush commands to import study data from CSV files.'
+type: module
+core_version_requirement: ^10 || ^11
+package: Custom
+dependencies:
+  - drupal:node

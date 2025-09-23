@@ -1,0 +1,6 @@
+services:
+  study_importer.commands:
+    class: \Drupal\study_importer\Commands\StudyImporterCommands
+    arguments: ['@entity_type.manager', '@logger.factory']
+    tags:
+      - { name: drush.command }
